@@ -1,0 +1,46 @@
+[
+  {
+    "id": "bunkei-python-data",
+    "title": "文系がゼロからPythonとデータの基礎を掴む3ステップ",
+    "description": "数式や環境構築で挫折しないための最短ルート。ブラウザ演習と統計リテラシーから実践へ進みます。",
+    "steps": [
+      {
+        "order": 1,
+        "siteId": "utokyo-python",
+        "note": "まずはGoogle Colabでブラウザ上からPythonを動かす"
+      },
+      {
+        "order": 2,
+        "siteId": "stat-data-science",
+        "note": "統計の基礎とデータの罠・正しい読み方を学ぶ"
+      },
+      {
+        "order": 3,
+        "siteId": "kaggle-learn",
+        "note": "実践的なミニ演習でデータ分析の手を動かす"
+      }
+    ]
+  },
+  {
+    "id": "cs-fundamentals",
+    "title": "CS基礎・Web開発を大学正規教材で体系的に学ぶ3ステップ",
+    "description": "断片的な解説記事に頼らず、世界標準の大学講義と公式リファレンスで揺るぎない基礎を固めます。",
+    "steps": [
+      {
+        "order": 1,
+        "siteId": "harvard-cs50",
+        "note": "コンピュータサイエンスの全体像と思考法を名講義で掴む"
+      },
+      {
+        "order": 2,
+        "siteId": "mdn-web-docs",
+        "note": "HTML・CSS・JavaScriptの正確な仕様と基礎を公式で学ぶ"
+      },
+      {
+        "order": 3,
+        "siteId": "full-stack-open",
+        "note": "ヘルシンキ大学の正規教材でモダンWeb開発を実践する"
+      }
+    ]
+  }
+]

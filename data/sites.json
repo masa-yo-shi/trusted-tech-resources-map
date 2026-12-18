@@ -1,0 +1,167 @@
+[
+  {
+    "id": "utokyo-python",
+    "title": "東京大学「Pythonプログラミング入門」",
+    "provider": "東京大学",
+    "url": "https://utokyo-ipp.github.io/",
+    "description": "文系・初心者向けに作られた東京大学の正規授業教材。環境構築不要でGoogle Colabからブラウザ上でそのままコードを実行しながら学べる。",
+    "level": ["文系・完全初心者", "独学初級"],
+    "format": ["読む（テキスト）", "ハンズオン"],
+    "attributes": ["登録不要", "日本語", "大学正規講義"],
+    "featured": true
+  },
+  {
+    "id": "kyoto-python",
+    "title": "京都大学「プログラミング演習 Python」",
+    "provider": "京都大学（KURENAI）",
+    "url": "https://repository.kulib.kyoto-u.ac.jp/handle/2433/285599",
+    "description": "京都大学学術情報リポジトリKURENAIで無償公開されている全学共通科目の公式教科書（2023年版）。文法からアルゴリズムの基礎まで丁寧な解説と演習問題が揃う。",
+    "level": ["文系・完全初心者", "独学初級"],
+    "format": ["読む（テキスト）", "ハンズオン"],
+    "attributes": ["登録不要", "日本語", "大学正規講義"],
+    "featured": true
+  },
+  {
+    "id": "tokyotech-mlnote",
+    "title": "東京工業大学（現・東京科学大学）『機械学習帳』",
+    "provider": "東京工業大学（現・東京科学大学）岡崎研究室",
+    "url": "https://chokkan.github.io/mlnote/",
+    "description": "正規講義の資料として公開されている機械学習の教科書。数式の導出とPython（Google Colab）による実装演習が一体となっており、原理から深く理解できる。",
+    "level": ["中級・実務"],
+    "format": ["読む（テキスト）", "ハンズオン"],
+    "attributes": ["登録不要", "日本語", "大学正規講義"],
+    "featured": true
+  },
+  {
+    "id": "utokyo-ocw",
+    "title": "UTokyo OCW / UTokyo Channel（東京大学オープンコースウェア）",
+    "provider": "東京大学",
+    "url": "https://ch.u-tokyo.ac.jp/",
+    "description": "東京大学が一般公開する公式講義動画・学術メディア（旧UTokyo OCW統合先）。情報科学・数理・データサイエンスなど幅広い正規講義や公開講座を視聴できる。",
+    "level": ["文系・完全初心者", "独学初級", "中級・実務"],
+    "format": ["動画講義"],
+    "attributes": ["登録不要", "日本語", "大学正規講義"],
+    "featured": false
+  },
+  {
+    "id": "shiga-ds",
+    "title": "滋賀大学「データサイエンス・AI入門」（滋賀大学MOOC）",
+    "provider": "滋賀大学（gacco公式特設ページ）",
+    "url": "https://gacco.org/shiga-u/",
+    "description": "日本初のデータサイエンス学部を創設した滋賀大学による無料オンライン公開講座群。「大学生のためのデータサイエンス」など文系でも学びやすい動画講義を提供。",
+    "level": ["文系・完全初心者", "独学初級"],
+    "format": ["動画講義"],
+    "attributes": ["日本語", "大学正規講義"],
+    "featured": false
+  },
+  {
+    "id": "harvard-cs50",
+    "title": "Harvard CS50",
+    "provider": "Harvard University",
+    "url": "https://cs50.harvard.edu/x/",
+    "description": "ハーバード大学の代表的なコンピュータサイエンス入門講義。C言語・Python・SQL・Web開発を通じて計算機科学の本質を学べる世界標準の公開講座。",
+    "level": ["文系・完全初心者", "独学初級"],
+    "format": ["動画講義", "ハンズオン"],
+    "attributes": ["登録不要", "英語", "大学正規講義"],
+    "featured": true
+  },
+  {
+    "id": "mit-ocw-python",
+    "title": "MIT OpenCourseWare（Introduction to CS and Programming Using Python）",
+    "provider": "Massachusetts Institute of Technology",
+    "url": "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/",
+    "description": "MITのコンピュータサイエンス入門科目（6.100L）の講義動画・スライド・課題一式。プログラミング経験ゼロから計算論的思考とPythonの基礎を体系的に習得できる。",
+    "level": ["独学初級"],
+    "format": ["動画講義", "読む（テキスト）", "ハンズオン"],
+    "attributes": ["登録不要", "英語", "大学正規講義"],
+    "featured": false
+  },
+  {
+    "id": "ossu-cs",
+    "title": "OSSU（Open Source Society University）",
+    "provider": "Open Source Society University",
+    "url": "https://github.com/ossu/computer-science",
+    "description": "世界中の大学の無料公開講義を組み合わせ、4年制大学のコンピュータサイエンス専攻と同等の学士カリキュラムを独学で修めるためのオープンソース・ロードマップ。",
+    "level": ["独学初級", "中級・実務"],
+    "format": ["読む（テキスト）", "動画講義", "ハンズオン"],
+    "attributes": ["登録不要", "英語", "大学正規講義"],
+    "featured": false
+  },
+  {
+    "id": "full-stack-open",
+    "title": "Full Stack Open（ヘルシンキ大学）",
+    "provider": "University of Helsinki",
+    "url": "https://fullstackopen.com/en/",
+    "description": "ヘルシンキ大学コンピュータサイエンス学科が公開するモダンWeb開発講座。React、Node.js、GraphQL、TypeScript、テスト、CI/CDまで実務水準で実践的に学べる。",
+    "level": ["独学初級", "中級・実務"],
+    "format": ["読む（テキスト）", "ハンズオン"],
+    "attributes": ["登録不要", "英語", "大学正規講義"],
+    "featured": true
+  },
+  {
+    "id": "stat-data-science",
+    "title": "総務省統計局「社会人のためのデータサイエンス入門／演習」",
+    "provider": "総務省統計局（gacco公式講座）",
+    "url": "https://gacco.org/stat-japan/",
+    "description": "公的統計を担う総務省統計局が提供する無料オンライン講座。統計リテラシーや公的データの見方、ビジネス課題でのデータ分析手法を基礎から学べる。",
+    "level": ["文系・完全初心者"],
+    "format": ["動画講義", "ハンズオン"],
+    "attributes": ["日本語", "公的機関"],
+    "featured": true
+  },
+  {
+    "id": "ipa-security",
+    "title": "IPA（情報処理推進機構）セキュリティ公開資料",
+    "provider": "独立行政法人 情報処理推進機構（IPA）",
+    "url": "https://www.ipa.go.jp/security/",
+    "description": "『安全なウェブサイトの作り方』をはじめ、情報セキュリティ対策のガイドラインや脆弱性解説を公的機関が一次情報として無償公開しているポータル。",
+    "level": ["独学初級", "中級・実務"],
+    "format": ["読む（テキスト）"],
+    "attributes": ["登録不要", "日本語", "公的機関"],
+    "featured": false
+  },
+  {
+    "id": "mext-mdash",
+    "title": "文部科学省「数理・データサイエンス・AI教育」関連公開教材",
+    "provider": "数理・データサイエンス・AI教育強化拠点コンソーシアム（文部科学省事業）",
+    "url": "https://www.mi.u-tokyo.ac.jp/consortium/e-learning.html",
+    "description": "文部科学省が推進するモデルカリキュラム（リテラシーレベル）に準拠した公式eラーニング教材・講義動画集。全国の大学が共同整備した信頼性の高い入門教材。",
+    "level": ["文系・完全初心者", "独学初級"],
+    "format": ["動画講義", "読む（テキスト）"],
+    "attributes": ["登録不要", "日本語", "公的機関", "大学正規講義"],
+    "featured": false
+  },
+  {
+    "id": "mdn-web-docs",
+    "title": "MDN Web Docs",
+    "provider": "Mozilla / Open Web Docs",
+    "url": "https://developer.mozilla.org/ja/",
+    "description": "HTML・CSS・JavaScript・Web APIの事実上の標準リファレンス兼体系的チュートリアル。仕様準拠の正確な一次情報として初心者からプロまで頼れる。",
+    "level": ["独学初級", "中級・実務"],
+    "format": ["読む（テキスト）", "ハンズオン"],
+    "attributes": ["登録不要", "日本語", "英語", "公式ドキュメント"],
+    "featured": true
+  },
+  {
+    "id": "kaggle-learn",
+    "title": "Kaggle Learn",
+    "provider": "Kaggle（Google）",
+    "url": "https://www.kaggle.com/learn",
+    "description": "Python・Pandas・SQL・機械学習の基礎を短時間で手を動かしながら習得できる公式マイクロコース。ブラウザ上のNotebook環境ですぐ演習に取り組める。",
+    "level": ["文系・完全初心者", "独学初級"],
+    "format": ["ハンズオン"],
+    "attributes": ["英語", "公式ドキュメント"],
+    "featured": false
+  },
+  {
+    "id": "microsoft-learn",
+    "title": "Microsoft Learn",
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/ja-jp/training/",
+    "description": "クラウド、AI、プログラミング言語、Git/GitHubの基礎などを体系的なラーニングパスとサンドボックス演習で無料学習できる開発元公式トレーニングプラットフォーム。",
+    "level": ["文系・完全初心者", "独学初級", "中級・実務"],
+    "format": ["読む（テキスト）", "ハンズオン"],
+    "attributes": ["登録不要", "日本語", "英語", "公式ドキュメント"],
+    "featured": false
+  }
+]

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>信頼できる無料テック教材・一次情報マップ</title>
+  <meta name="description" content="SEO記事やアフィリエイトを排除し、大学・公的機関・公式開発元が無料公開する一次情報テック教材だけを厳選した学習マップ。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">メインコンテンツへ移動</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <line x1="9" y1="7" x2="16" y2="7"></line>
+            <line x1="9" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </span>
+        <span class="brand-name">一次情報テック教材マップ</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="#roadmaps">ロードマップ</a>
+        <a href="#resources">教材一覧</a>
+        <a href="#criteria">掲載基準</a>
+      </nav>
+    </div>
+
+    <div class="container hero">
+      <p class="hero-eyebrow">大学正規講義・公的機関・公式ドキュメント厳選</p>
+      <h1 class="hero-title">信頼できる無料テック教材・一次情報マップ</h1>
+      <p class="hero-lead">
+        SEO目的のまとめ記事、スクール誘導アフィリエイト、AI量産サイトを排除し、
+        国内外の大学・公的機関・公式開発元が無料公開している正規教材だけを整理しました。
+      </p>
+      <ul class="hero-pillars" aria-label="本サイトの特徴">
+        <li>広告・アフィリエイト完全排除</li>
+        <li>無料公開の一次情報のみ収録</li>
+        <li>目的別ロードマップ＆多軸フィルタ対応</li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <div id="load-error" class="error-banner" role="alert" hidden>
+      <h2 class="error-title">教材データの読み込みに失敗しました</h2>
+      <p id="load-error-detail" class="error-detail"></p>
+      <p class="error-hint">
+        ローカル環境でHTMLファイルを直接開いている場合（<code>file://</code>）、ブラウザのセキュリティ制限によりJSONを読み込めません。
+        リポジトリ直下で <code>python3 -m http.server 8000</code> を実行し、<code>http://localhost:8000</code> からアクセスしてください。
+      </p>
+    </div>
+
+    <!-- Section 1: Purpose-based 3-step mini roadmaps -->
+    <section id="roadmaps" class="section" aria-labelledby="roadmaps-heading">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">LEARNING ROADMAPS</p>
+          <h2 id="roadmaps-heading" class="section-title">目的別 3ステップ・ミニロードマップ</h2>
+          <p class="section-subtitle">
+            何から始めるべきか迷う場合は、目的に合わせた3つの公式教材を順番に進めてみてください。
+          </p>
+        </div>
+      </div>
+
+      <div id="roadmap-list" class="roadmap-grid" aria-live="polite">
+        <p class="loading-text">ロードマップを読み込んでいます...</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Filterable primary-source resource catalog -->
+    <section id="resources" class="section" aria-labelledby="resources-heading">
+      <div class="section-header section-header--split">
+        <div>
+          <p class="section-eyebrow">PRIMARY SOURCE CATALOG</p>
+          <h2 id="resources-heading" class="section-title">厳選テック教材一覧</h2>
+          <p class="section-subtitle">
+            対象レベル・学習形式・属性タグやキーワードで、今の自分に合う一次教材を絞り込めます。
+          </p>
+        </div>
+        <p id="result-count" class="result-count" aria-live="polite" aria-atomic="true">読み込み中...</p>
+      </div>
+
+      <div class="filter-panel" role="region" aria-label="教材の検索・絞り込み">
+        <div class="filter-toolbar">
+          <div class="search-field">
+            <label for="search-input" class="search-label">キーワード検索</label>
+            <div class="search-input-wrap">
+              <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="教材名・提供元・説明文で検索（例：Python、東大、統計）"
+                autocomplete="off"
+              >
+            </div>
+          </div>
+
+          <div class="mode-control">
+            <span id="match-mode-label" class="control-label">複数タグの一致条件</span>
+            <div class="segmented-toggle" role="group" aria-labelledby="match-mode-label">
+              <button
+                type="button"
+                id="mode-and"
+                class="segmented-btn"
+                data-mode="AND"
+                aria-pressed="true"
+              >
+                AND（すべて一致）
+              </button>
+              <button
+                type="button"
+                id="mode-or"
+                class="segmented-btn"
+                data-mode="OR"
+                aria-pressed="false"
+              >
+                OR（いずれかに一致）
+              </button>
+            </div>
+          </div>
+
+          <div class="reset-control">
+            <button type="button" id="reset-filters" class="btn-secondary" disabled>
+              絞り込みをリセット
+            </button>
+          </div>
+        </div>
+
+        <div id="filter-axes" class="filter-axes">
+          <!-- Filter chip groups populated dynamically by app.js -->
+        </div>
+      </div>
+
+      <div id="resource-list" class="resource-grid" aria-live="polite">
+        <p class="loading-text">教材データを読み込んでいます...</p>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p class="empty-state-title">条件に一致する教材が見つかりませんでした</p>
+        <p class="empty-state-text">
+          選択中のタグを減らすか、一致条件を「OR（いずれかに一致）」に切り替えてお試しください。
+        </p>
+        <button type="button" id="empty-reset-btn" class="btn-primary">
+          条件をリセットして全件表示
+        </button>
+      </div>
+    </section>
+
+    <!-- Section 3: Selection criteria -->
+    <section id="criteria" class="section section--criteria" aria-labelledby="criteria-heading">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">CURATION POLICY</p>
+          <h2 id="criteria-heading" class="section-title">掲載基準・選定ルール</h2>
+          <p class="section-subtitle">
+            本マップは「学習者がノイズに惑わされず、信頼できる一次情報に最短で到達すること」を目的に運用しています。
+          </p>
+        </div>
+      </div>
+
+      <div class="criteria-list">
+        <details class="criteria-item" open>
+          <summary class="criteria-summary">
+            <span>掲載対象とする教材（一次情報の基準）</span>
+            <span class="criteria-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="criteria-body">
+            <ul>
+              <li><strong>大学正規講義・公開教材：</strong>国内外の大学や研究室が正規授業資料・OCW・MOOCとして無料公開しているテキスト、講義動画、演習教材。</li>
+              <li><strong>公的機関の公開資料・講座：</strong>総務省統計局、IPA（情報処理推進機構）、文部科学省および関連コンソーシアムなどが提供する公式教材・ガイドライン。</li>
+              <li><strong>公式ドキュメント・開発元教材：</strong>仕様策定元・プラットフォーム運営元・オープンソースコミュニティ公式が維持管理するリファレンスおよびハンズオン講座。</li>
+              <li><strong>無償での学習可能性：</strong>主要な学習コンテンツを無料で閲覧・受講できること（任意の修了証発行のみ有料のMOOC講座は対象に含みます）。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="criteria-item">
+          <summary class="criteria-summary">
+            <span>除外対象とするサイト・記事</span>
+            <span class="criteria-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="criteria-body">
+            <ul>
+              <li><strong>アフィリエイト・スクール誘導メディア：</strong>プログラミングスクールや転職エージェントへの送客を主目的とした比較サイト・まとめブログ。</li>
+              <li><strong>SEOマーケティング記事：</strong>検索上位表示のみを狙って一次情報を浅く要約・焼き直しした二次記事。</li>
+              <li><strong>AI量産コンテンツファーム：</strong>出典や技術的検証が不明確なまま自動生成・大量公開された解説サイト。</li>
+              <li><strong>有料課金前提の教材：</strong>導入部のみ無料で、学習の本編がサブスクリプションや購入を前提とするサービス。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="criteria-item">
+          <summary class="criteria-summary">
+            <span>教材データの管理・追加提案について</span>
+            <span class="criteria-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="criteria-body">
+            <p>
+              すべての教材およびロードマップは <code>data/sites.json</code> と <code>data/roadmaps.json</code> で管理しています。
+              リンク切れの修正や新たな一次情報教材の追加提案は、GitHubリポジトリ上のJSON編集・Pull Requestを通じて行える設計です。
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">信頼できる無料テック教材・一次情報マップ</p>
+      <p class="footer-note">
+        掲載されている各教材の著作権・運営権限はそれぞれの大学・公的機関・公式提供元に帰属します。
+        外部リンク先の内容や公開状況は変更される場合があります。
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
